@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Meta information -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Basic HTML tutorial page for RU i-Tech Frontend Bootcamp.">
+  <title>My First Webpage</title>
+
+  <!-- Inline CSS just for demonstration -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f9f9f9;
+    }
+    header, footer {
+      background-color: #4169E1;
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    section {
+      margin-top: 20px;
+      background-color: white;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 8px;
+    }
+    ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Welcome to My First Webpage</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT AREA -->
+  <main>
+    <!-- About Section -->
+    <section id="about">
+      <h2>About This Page</h2>
+      <p>This webpage demonstrates the <strong>foundations of HTML</strong> — structure, elements, attributes, and semantics. It’s a small step toward understanding how websites are built.</p>
+      <p>HTML gives structure to web content, while CSS adds style and design. Later, you’ll use JavaScript and React to make these pages interactive!</p>
+    </section>
+
+    <!-- Image and Semantic Example -->
+    <section id="gallery">
+      <h2>Gallery Example</h2>
+      <figure>
+        <img src="image-url" alt="Sample placeholder image for HTML demo">
+        <figcaption>An example image using the &lt;figure&gt; and &lt;figcaption&gt; tags.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Lists and Div/Span -->
+    <section id="skills">
+      <h2>Top 5 Skills for Frontend Developers</h2>
+      <p>Frontend developers need both technical and creative skills. Here are some examples:</p>
+      <ul>
+        <li><span style="color:#4169E1;">HTML</span> — Structure and semantics</li>
+        <li>CSS — Styling and layout</li>
+        <li>JavaScript — Interactivity</li>
+        <li>Version Control — Collaboration with Git & GitHub</li>
+        <li>Communication — Working in teams effectively</li>
+      </ul>
+      <div>
+        <p><em>Tip:</em> The <code>&lt;div&gt;</code> element is great for grouping, while <code>&lt;span&gt;</code> is used for inline text styling.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 My First Webpage | Built during the RU i-Tech x DOAT Frontend Bootcamp</p>
+  </footer>
+
+</body>
+</html>

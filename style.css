@@ -1,0 +1,103 @@
+/* === Global Styles === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: white;
+  color: #222;
+}
+
+/* === Set Theme Colors === */
+:root {
+  --primary-color: #ffffff;
+  --secondary-color: #0d47a1;
+  --accent-color: #c0c0c0;
+}
+
+/* === Shared Header === */
+header {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  padding: 1rem;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* === Sidebar Layout === */
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+  position: fixed;
+}
+
+.sidebar a {
+  color: var(--primary-color);
+  text-decoration: none;
+  padding: 15px 25px;
+  display: block;
+  font-weight: 500;
+}
+
+.sidebar a:hover {
+  background-color: var(--accent-color);
+  color: var(--secondary-color);
+}
+
+
+
+
+/* === Table Layout === */
+.container {
+  padding: 2rem;
+  margin-left: 260px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2rem;
+}
+
+table th, table td {
+  border: 1px solid var(--accent-color);
+  padding: 12px;
+  text-align: left;
+}
+
+table th {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+}
+
+
+
+
+/* === Responsive Design === */
+@media screen and (max-width: 768px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .container {
+    margin-left: 0;
+    padding: 1rem;
+  }
+
+  table {
+    font-size: 0.9rem;
+  }
+}
