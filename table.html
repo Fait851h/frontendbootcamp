@@ -21,7 +21,11 @@
   </header>
 
   <div class="container">
-    <h1 style="color:red;">User List</h1>
+    <div id = "pageHeader">
+      <h1>User List</h1>
+      <button id="addUserBtn">Add User</button>
+    </div>
+    
     <table>
       <thead>
         <tr>
@@ -31,33 +35,12 @@
           <th>Role</th>
         </tr>
       </thead>
-      <tbody>
-        <tr>
-          <td>1</td>
-          <td>User One</td>
-          <td>userone@email.com</td>
-          <td>Admin</td>
-        </tr>
-        <tr>
-          <td>2</td>
-          <td>User Two</td>
-          <td>usertwo@email.com</td>
-          <td>Editor</td>
-        </tr>
-        <tr>
-          <td>3</td>
-          <td>User Three</td>
-          <td>userthree@email.com</td>
-          <td>User</td>
-        </tr>
-        <tr>
-          <td>4</td>
-          <td>user Four</td>
-          <td>userfour@email.com</td>
-          <td>Alumni</td>
-        </tr>
+      <tbody id="userTableBody">
+        
       </tbody>
     </table>
   </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
