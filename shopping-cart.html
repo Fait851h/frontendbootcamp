@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart Exercise</title>
+</head>
+<body>
+  <h1>🛒 My Shopping Cart</h1>
+  <p>Open your browser console to interact with the cart</p>
+
+  <script>
+    class Product {
+      constructor(name, price, quantity) {
+        this.name = name;
+        this.price = price;
+        this.quantity = quantity;
+      }
+    }
+
+    class Cart {
+      constructor() {
+        this.items = [];
+      }
+
+      addItem(product) {
+        this.items.push(product);
+        console.log(`${product.name} added to cart`);
+      }
+
+      removeItem(productName) {
+        this.items = this.items.filter(item => item.name !== productName);
+        console.log(`${productName} removed from cart`);
+      }
+
+      viewCart() {
+        console.log('🧺 Your cart contains:');
+        if (this.items.length === 0) {
+          console.log('Your cart is empty.');
+        } else {
+          this.items.forEach(item => {
+            console.log(`${item.name} - KES ${item.price} x ${item.quantity}`);
+          });
+        }
+      }
+    }
+
+    let bread = new Product("Bread", 50, 1);
+    let milk = new Product("Milk", 60, 2);
+    let eggs = new Product("Eggs", 20, 12);
+    let samosa = new Product("Samosa", 30, 3);
+    let cake = new Product("Cake", 200, 1);
+    let sausages = new Product("Sausages", 100, 5);
+
+    let myCart = new Cart();
+    myCart.addItem(bread);
+    myCart.addItem(milk);
+    myCart.addItem(eggs);
+
+    myCart.removeItem("Milk");
+    myCart.viewCart();
+  </script>
+</body>
+</html>
